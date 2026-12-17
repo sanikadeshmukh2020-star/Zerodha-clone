@@ -9,11 +9,9 @@
     "@testing-library/user-event": "^13.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
     "react-scripts": "5.0.1",
-<<<<<<< HEAD
     "router-dom": "^3.3.13",
-=======
->>>>>>> d81fc259124021eb6a0e0c79d763091e0e800338
     "web-vitals": "^2.1.4"
   },
   "scripts": {

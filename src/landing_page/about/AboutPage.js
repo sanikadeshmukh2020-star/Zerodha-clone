@@ -1,24 +1,15 @@
-import React from 'react';
-import Hero from './Hero';
-import Awards from './Team';
 
-
-import OpenAccount from '../OpenAccount';
-import Navbar from '../Navbar';
-import Footer from '../Footer';
+import React from "react";
+import Hero from "./Hero";
+import Team from "./Team";
 
 function AboutPage() {
-    return ( 
+    return (
         <>
-            <Navbar/>
-            <Hero/>
-            <Team/>
-            <OpenAccount/>
-            <Footer/>
-            
-              
+            <Hero />
+            <Team />
         </>
-     );
+    );
 }
 
 export default AboutPage;
